@@ -1,147 +1,92 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080b0a">
-  <meta name="description" content="MadeEternity — разработчик. Java, Python, базы данных и проекты.">
-  <title>MadeEternity — Developer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090809" />
+  <meta name="description" content="EternityDLC — клиент, созданный для комфортной игры." />
+  <title>EternityDLC — Наслаждайся игрой</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <canvas id="ambient" aria-hidden="true"></canvas>
-  <div class="noise"></div>
-  <header class="nav glass">
-    <a class="wordmark" href="#top"><span class="wordmark-dot"></span> madeeternity<span class="wordmark-muted">.dev</span></a>
-    <nav>
-      <a href="#about">Обо мне</a><a href="#projects">Проекты</a><a href="#stack">Стек</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="EternityDLC — главная">
+      <img src="assets/logo-e.png" alt="Логотип EternityDLC" />
+      <span>Eternity<span class="brand-accent">DLC</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a class="active" href="#home">Главная</a>
+      <a href="#features">Преимущества</a>
+      <a href="#showcase">Обзор</a>
+      <a href="#stats">Статистика</a>
     </nav>
-    <div class="nav-right">
-      <span class="availability"><i></i> Available</span>
-      <a class="nav-contact" href="https://t.me/madeeternity" target="_blank" rel="noreferrer">Связаться <span>↗</span></a>
-    </div>
+    <a class="header-cta" href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Наш Telegram <span>↗</span></a>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT DEVELOPER <span class="eyebrow-index">/ 2026</span></div>
-        <h1>Создаю цифровые<br><span class="gradient-text">вещи с характером.</span></h1>
-        <p class="hero-lead">Разработка приложений, автоматизация и собственные продукты. Люблю чистую архитектуру, продуманные детали и интерфейсы, которыми приятно пользоваться.</p>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> YOUR GAME. YOUR RULES.</div>
+        <h1>Наслаждайся игрой<br>вместе с <span>EternityDLC</span></h1>
+        <p class="hero-description">Продуманный игровой клиент с приятным интерфейсом, гибкими настройками и вниманием к каждой детали.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Смотреть проекты <span>↘</span></a>
-          <a class="button button-quiet" href="https://t.me/madeeternity" target="_blank" rel="noreferrer">Telegram <span>↗</span></a>
+          <a class="button button-primary" href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Перейти к покупке <span>↗</span></a>
+          <a class="button button-secondary" href="#features">Узнать больше <span>↓</span></a>
         </div>
-        <div class="hero-meta">
-          <div><span class="meta-label">LOCATION</span><strong>Russia</strong></div>
-          <div><span class="meta-label">STATUS</span><strong><i class="status-dot"></i> Active</strong></div>
-          <div><span class="meta-label">FOCUS</span><strong>Software & products</strong></div>
-        </div>
+        <div class="hero-note"><span class="note-line"></span> Создан для тех, кто ценит комфорт</div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="visual-grid"></div><div class="light-ribbon ribbon-a"></div><div class="light-ribbon ribbon-b"></div>
-        <div class="visual-glass-panel"><span class="panel-index">DIGITAL CRAFT / 001</span>
-          <div class="panel-code"><span>01</span> const ideas = creativity;<br><span>02</span> const code = ideas.build();<br><span>03</span> deploy(code);<i></i></div>
-          <div class="panel-footer"><span>DESIGN × ENGINEERING</span><span class="panel-pulse"></span></div>
-        </div><div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
-        <div class="visual-coordinate">INDEPENDENT<br>BY DESIGN</div>
+      <div class="hero-art reveal reveal-delay">
+        <div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+        <div class="art-card"><img src="assets/logo-e.png" alt="EternityDLC" /></div>
+        <div class="art-caption"><span class="caption-mark"></span><div><b>ETERNITY DLC</b><small>MAKE EVERY MOMENT COUNT</small></div></div>
+        <div class="art-index">01 <i></i> 04</div>
+      </div>
+      <a class="scroll-cue" href="#features"><span></span> Листай вниз</a>
+    </section>
+
+    <section class="intro section-wrap" id="features">
+      <div class="section-kicker reveal">01 / НАШИ ПРЕИМУЩЕСТВА</div>
+      <div class="section-heading reveal"><h2>Всё, что важно.<br><span>Ничего лишнего.</span></h2><p>Мы собрали ключевые особенности EternityDLC, чтобы игровой процесс оставался комфортным, а управление — понятным.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large reveal"><div class="feature-top"><span class="feature-number">01</span><span class="feature-icon">✳</span></div><div><h3>Продуманный интерфейс</h3><p>Аккуратный внешний вид и понятная структура. Всё необходимое находится там, где его ожидаешь увидеть.</p></div><div class="feature-line"></div></article>
+        <article class="feature-card reveal reveal-delay"><div class="feature-top"><span class="feature-number">02</span><span class="feature-icon">◈</span></div><div><h3>Гибкая настройка</h3><p>Настраивай визуальные элементы и функции под собственные предпочтения.</p></div><div class="feature-line"></div></article>
+        <article class="feature-card reveal"><div class="feature-top"><span class="feature-number">03</span><span class="feature-icon">↗</span></div><div><h3>Развитие проекта</h3><p>Следим за проектом, исправляем недочёты и работаем над дальнейшими улучшениями.</p></div><div class="feature-line"></div></article>
+        <article class="feature-card reveal reveal-delay"><div class="feature-top"><span class="feature-number">04</span><span class="feature-icon">⌘</span></div><div><h3>Поддержка</h3><p>Если возникнут вопросы, команда поможет разобраться и подскажет, что делать дальше.</p></div><div class="feature-line"></div></article>
+      </div>
+      <div class="feature-strip reveal"><span>Комфортный интерфейс</span><i></i><span>Регулярные улучшения</span><i></i><span>Гибкие настройки</span><i></i><span>Поддержка проекта</span></div>
+    </section>
+
+    <section class="showcase section-wrap" id="showcase">
+      <div class="section-kicker reveal">02 / ВИЗУАЛЬНЫЙ ОБЗОР</div>
+      <div class="showcase-panel reveal">
+        <div class="showcase-copy"><span class="mini-label">TAKE A CLOSER LOOK</span><h2>Почувствуй<br>разницу <span>сам.</span></h2><p>Посмотри материалы проекта и познакомься с EternityDLC поближе.</p><a class="button button-primary" href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Смотреть в Telegram <span>↗</span></a></div>
+        <div class="showcase-visual"><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><img src="assets/logo-e.png" alt="EternityDLC — символ проекта"/><span class="visual-label">E / ETERNITY DLC</span></div>
       </div>
     </section>
 
-    <section class="section about-section reveal" id="about">
-      <div class="section-heading"><div><span class="section-kicker">01 — PROFILE</span><h2>Немного обо мне</h2></div><span class="section-aside">Коротко и по делу</span></div>
-      <div class="about-grid">
-        <article class="glass about-card">
-          <span class="card-overline">WHO I AM</span>
-          <h3>Разработчик,<br>которому интересно<br>как всё устроено.</h3>
-          <p>Пишу код, собираю проекты и разбираюсь в технологиях не только на уровне использования. От идеи и логики до интерфейса и запуска.</p>
-          <div class="about-tags"><span>Backend</span><span>Automation</span><span>Web</span></div>
-        </article>
-        <div class="facts-grid">
-          <div class="glass fact-card"><span class="fact-label">AGE</span><strong>17</strong><small>лет</small></div>
-          <div class="glass fact-card"><span class="fact-label">COUNTRY</span><strong>RU</strong><small>Russia</small></div>
-          <div class="glass fact-card"><span class="fact-label">MODE</span><strong>Build</strong><small>создаю и улучшаю</small></div>
-          <div class="glass fact-card"><span class="fact-label">CONTACT</span><strong>@madeeternity</strong><small>Telegram</small></div>
-        </div>
+    <section class="stats section-wrap" id="stats">
+      <div class="section-kicker reveal">03 / ПРОЕКТ</div>
+      <div class="stats-heading reveal"><h2>Создаём.<br><span>Улучшаем.</span></h2><p>Мы продолжаем развивать EternityDLC и делаем проект лучше вместе с его сообществом.</p></div>
+      <div class="stats-grid reveal">
+        <div class="stat"><strong>24/7</strong><span>На связи с сообществом</span></div>
+        <div class="stat"><strong>∞</strong><span>Идей для развития</span></div>
+        <div class="stat"><strong>01</strong><span>Проект — EternityDLC</span></div>
       </div>
     </section>
 
-    <section class="section projects-section reveal" id="projects">
-      <div class="section-heading"><div><span class="section-kicker">02 — SELECTED WORK</span><h2>Избранные проекты</h2></div><span class="section-aside">03 projects</span></div>
-      <div class="projects-list">
-        <article class="project-card glass project-wide">
-          <div class="project-image"><img src="assets/scaryworld.jpg" alt="ScaryWorld project preview"><span class="project-number">01 / GAME SERVER</span><span class="image-arrow">↗</span></div>
-          <div class="project-body"><div class="project-topline"><span class="project-type">MINECRAFT · COMMUNITY</span><span class="project-year">2025 — 2026</span></div><h3>ScaryWorld</h3><p>Игровой сервер Minecraft с собственной атмосферой и развитием сообщества. Проект ориентирован на актуальные версии игры и включает поддержку диапазона 1.21.4–26.2.</p><div class="project-details"><span>Версии <b>1.21.4–26.2</b></span><span>Направление <b>Game server</b></span></div><div class="project-bottom"><a href="https://t.me/scaryworldsu" target="_blank" rel="noreferrer">Перейти к проекту <span>↗</span></a><button class="text-button" data-readme="scary">Подробнее <span>＋</span></button></div></div>
-        </article>
-        <article class="project-card glass project-wide">
-          <div class="project-image project-image-dark"><div class="eternity-wordmark">ETERNITY<span> / DLC</span></div><div class="eternity-lines"></div><span class="project-number">02 / CLIENT</span><span class="image-arrow">↗</span></div>
-          <div class="project-body"><div class="project-topline"><span class="project-type">MINECRAFT · CLIENT</span><span class="project-year">2025 — 2026</span></div><h3>EternityDLC</h3><p>Клиент для Minecraft 1.21.4, разработанный с поддержкой ReallyWorld и Spookytime. Отдельный проект со своим развитием и сообществом.</p><div class="project-details"><span>Версия <b>1.21.4</b></span><span>Поддержка <b>ReallyWorld · Spookytime</b></span></div><div class="project-bottom"><a href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Перейти к проекту <span>↗</span></a><button class="text-button" data-readme="eternity">Подробнее <span>＋</span></button></div></div>
-        </article>
-        <article class="project-card glass project-wide">
-          <div class="project-image radi-visual"><img src="assets/radi-vpn.png" alt="RadiVPN project preview"><span class="project-number">03 / NETWORK</span><span class="image-arrow">↗</span></div>
-          <div class="project-body"><div class="project-topline"><span class="project-type">VPN · CONNECTIVITY</span><span class="project-year">2026</span></div><h3>RadiVPN</h3><p>VPN-сервис с несколькими локациями, стабильным подключением и вниманием к скорости и пингу. Продукт развивается вокруг простого и надёжного доступа к сети.</p><div class="project-details"><span>Фокус <b>Скорость и стабильность</b></span><span>Тип <b>VPN service</b></span></div><div class="project-bottom"><span class="project-label">PRODUCT / SERVICE</span><button class="text-button" data-readme="radi">Подробнее <span>＋</span></button></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section stack-section reveal" id="stack">
-      <div class="section-heading"><div><span class="section-kicker">03 — TOOLKIT</span><h2>Технологии и инструменты</h2></div><span class="section-aside">Current stack</span></div>
-      <div class="stack-panel glass">
-        <div class="stack-intro"><h3>Инструменты,<br>с которыми работаю.</h3><p>Уровень отражает мой текущий опыт и практику, а не формальную сертификацию.</p></div>
-        <div class="skills">
-          <div class="skill"><div><span>Java</span><b>92%</b></div><i style="--level:92%"></i></div>
-          <div class="skill"><div><span>Python</span><b>90%</b></div><i style="--level:90%"></i></div>
-          <div class="skill"><div><span>MariaDB</span><b>90%</b></div><i style="--level:90%"></i></div>
-          <div class="skill"><div><span>MySQL</span><b>92%</b></div><i style="--level:92%"></i></div>
-          <div class="skill"><div><span>SQLite</span><b>88%</b></div><i style="--level:88%"></i></div>
-          <div class="skill"><div><span>C#</span><b>50%</b></div><i style="--level:50%"></i></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section terminal-section reveal">
-      <div class="section-heading"><div><span class="section-kicker">04 — LIVE SESSION</span><h2>Рабочая среда</h2></div><span class="section-aside">Interactive terminal</span></div>
-      <div class="terminal glass">
-        <div class="terminal-bar"><div class="window-controls"><i></i><i></i><i></i></div><span>madeeternity — zsh — 80×24</span><span class="terminal-live"><i></i> LOCAL</span></div>
-        <div class="terminal-content">
-          <pre class="arch-logo">       /\\
-      /  \\
-     /\\   \\
-    /      \\
-   /   ,,   \\
-  /   |  |   \\
- /_-''    ''-_\\</pre>
-          <div class="terminal-output">
-            <div class="terminal-welcome">Arch Linux <span>·</span> x86_64</div>
-            <div class="terminal-rule">────────────────────────────────────────────</div>
-            <div class="terminal-info"><span>OS</span> Arch Linux x86_64</div>
-            <div class="terminal-info"><span>HOST</span> madeeternity.dev</div>
-            <div class="terminal-info"><span>USER</span> madeeternity</div>
-            <div class="terminal-info"><span>AGE</span> 17 years</div>
-            <div class="terminal-info"><span>COUNTRY</span> Russia</div>
-            <div class="terminal-info"><span>STATUS</span> <b class="terminal-green">● Active</b></div>
-            <div class="terminal-info"><span>STACK</span> Java · Python · SQL · C#</div>
-            <div class="terminal-rule">────────────────────────────────────────────</div>
-            <div class="terminal-help">Type <b>help</b> to see available commands.</div>
-            <div id="terminal-history"></div>
-            <form id="terminal-form" autocomplete="off"><label> <span class="terminal-user">madeeternity</span><span class="terminal-at">@</span><span class="terminal-host">arch</span> <span class="terminal-path">~</span> <span class="terminal-prompt">❯</span> </label><input id="terminal-input" aria-label="Terminal command" spellcheck="false" placeholder="type a command..."></form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <a class="wordmark" href="#top"><span class="wordmark-dot"></span> madeeternity<span class="wordmark-muted">.dev</span></a>
-      <span>Designed & built with intention.</span>
-      <a href="https://t.me/madeeternity" target="_blank" rel="noreferrer">Telegram ↗</a>
-      <span class="copyright">© 2026</span>
-    </footer>
+    <section class="final-cta section-wrap reveal"><div class="cta-glow"></div><span class="mini-label">BECOME A PART OF IT</span><h2>Готов попробовать<br><span>EternityDLC?</span></h2><p>Присоединяйся к нашему сообществу и следи за обновлениями проекта.</p><a class="button button-primary" href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Присоединиться <span>↗</span></a></section>
   </main>
 
-  <div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><span class="section-kicker">PROJECT NOTES</span><h2 id="modal-title"></h2><p id="modal-copy"></p><div id="modal-tags" class="about-tags"></div></div></div>
+  <footer class="footer section-wrap">
+    <a class="brand footer-brand" href="#home"><img src="assets/logo-e.png" alt=""/><span>Eternity<span class="brand-accent">DLC</span></span></a>
+    <span class="copyright">© 2026 EternityDLC. Все права защищены.</span>
+    <div class="footer-links"><a href="https://t.me/eternitydlc" target="_blank" rel="noreferrer">Telegram ↗</a><a href="#home">Наверх ↑</a></div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
